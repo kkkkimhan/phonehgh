@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>저메추</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="bowl-title meat-topping">
+        <h1>저메추</h1>
+    </div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="Chatbot.html">챗봇 물어보기</a></li>
+        <li><a href="#">여행지</a></li>
+        <li><a href="#">소개</a></li>
+        <li><a href="memo.html">방명록</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="top-image-section">
+        <img src="ing.webp" alt="맛있는 볶음밥" class="main-ing-img">
+    </section>
+
+    <section class="featured-post">
+      <div class="post-info">
+        <h2>저녁 메뉴를 기깔나게 추천해드립니다.</h2>
+        <p>맛있는 저녁식사가 되십시오.</p>
+      </div>
+    </section>
+
+    <div class="slideWrap">
+        <div class="slideshow">
+            <img src="./myImg/img1.jpg" alt="Featured Post 1">
+            <img src="./myImg/img2.jpg" alt="Featured Post 2">
+            <img src="./myImg/img3.jpg" alt="Featured Post 3">
+        </div>
+    </div>
+
+    <table class="weekly-schedule">
+        <thead>
+          <tr>
+            <th>일</th><th>월</th><th>화</th><th>수</th><th>목</th><th>금</th><th>토</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td onclick="showAlert('집밥')">집밥</td>
+            <td onclick="showAlert('치즈 돈가스')">치즈 돈가스</td>
+            <td onclick="showAlert('떡볶이')">떡볶이</td>
+            <td onclick="showAlert('봄동 비빔밥')">봄동 비빔밥</td>
+            <td onclick="showAlert('라면')">라면</td>
+            <td onclick="showAlert('집밥')">집밥</td>
+            <td onclick="showAlert('고기')">고기</td>
+          </tr>
+        </tbody>
+      </table>
+  
+     <div class="post-form">
+        <h2>게시글 작성</h2>
+        <input type="text" id="post-title" placeholder="제목">
+        <textarea id="post-content" placeholder="내용"></textarea>
+        <button id="submit-btn">게시하기</button>
+      </div>
+  
+      <div id="post-container"></div>
+  </main>
+
+  <div class="sidebar-trigger" id="sidebar-trigger"></div>
+
+  <aside class="sidebar" id="online-sidebar">
+    <h2 style="text-align: center; color: #c17a08; margin-bottom: 15px;">저메추</h2>
+    <ul id="online-users"></ul>
+  </aside>
+ 
+  <footer>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>
